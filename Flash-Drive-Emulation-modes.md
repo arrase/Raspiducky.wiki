@@ -1,5 +1,3 @@
-### Flash drive emulation
-
 Raspiducky can emulate a flash drive for copy files from/into it or as a way for easy configure the device and boot payload.
 
 That behaviour can be configured editing **_/etc/raspiducky/raspiducky.conf_**
