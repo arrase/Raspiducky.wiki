@@ -10,7 +10,7 @@ A flash drive is mounted with the configuration files exposed
 
      STORAGE_MODE=config
 
-### Configuration mode
+### Flash Drive mode
 
 A flash drive is mounted, now you can copy from/to Raspiducky and the host computer. By default the available storage size is 100MB.
 
