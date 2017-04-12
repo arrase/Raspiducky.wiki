@@ -23,7 +23,7 @@ Now you can insert the SD card and do the first login for install Raspiducky
 * Login as pi
 * Run an update
 
-       apt update
+      apt update
 
 * Install git
 
