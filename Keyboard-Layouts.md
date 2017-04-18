@@ -1,4 +1,6 @@
-If you have problems when printing certain symbols try adjust your keyboard layout at _/etc/raspiducky/keyboard_layouts/current.py_
+If you have problems when printing certain symbols try adjust your keyboard layout at:
+
+      /etc/raspiducky/keyboard_layouts/current.py
 
 Also, there is a workaround when a symbol can be printed, just convert your string to base64, by example for run a reverse shell when you are unable to print **<** or **>** :
 
