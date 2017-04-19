@@ -21,3 +21,7 @@ For resize Flash drive:
      sudo rm $STORAGE_FILE
      sudo dd if=/dev/zero of=$STORAGE_FILE bs=1024 count=$FLASH_DISK_SIZE 
      sudo mkfs.vfat $STORAGE_FILE
+
+### Disable emulation
+
+     STORAGE_MODE=none
